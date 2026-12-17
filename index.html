@@ -1349,6 +1349,17 @@ footer { padding: 54px 40px 66px; text-align: center; border-top: 1px solid var(
 footer p { font-size: 15px; color: var(--muted); }
 footer a { color: var(--accent); font-weight: 500; }
 .credit-line { font-size: 13.5px; margin-top: 12px; }
+footer .legal-line { font-size: 13.5px; line-height: 1.55; max-width: 40em; margin: 12px auto 0; }
+
+/* WHO WE ARE (About): legal name, status and board */
+.board-label { font-size: 15px; font-weight: 700; color: var(--ink); margin: 26px 0 10px; }
+.board-list { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.board-list li { font-size: 17px; color: var(--body); }
+/* on the stacked layout it follows the white Types of events band, so a
+   rule keeps the two from running together */
+@media (max-width: 1080px) {
+  #about-who { border-top: 1px solid var(--line); }
+}
 
 /* ================================================================
    DC FLAG FURNITURE — three stars and two bars
@@ -1728,6 +1739,26 @@ footer .flag-mark { margin-bottom: 22px; }
     </div>
   </section>
 
+  <!-- WHO WE ARE. Legal name, 501(c)(3) status and the board, as counsel
+       asked (Dec 2026). The description follows the Form 1023 narrative;
+       keep the two in step. Do not say "tax-deductible" here or anywhere
+       until the IRS determination letter arrives. -->
+  <section class="section" id="about-who">
+    <div class="wrap">
+      <h2 class="reveal">Who we are</h2>
+      <div class="prose reveal">
+        <p>DC Abundance is a program of Peoples Abundance Corporation, a District of Columbia nonprofit. We educate the public about policy reforms that expand the supply of what communities need, in areas like housing, energy, scientific research and infrastructure, mainly through public talks, discussions and workshops, and through written analysis. Our work is nonpartisan, and we do not support or oppose candidates for office.</p>
+        <p>Our application for 501(c)(3) status is pending with the IRS.</p>
+      </div>
+      <p class="board-label reveal">Board of directors</p>
+      <ul class="board-list reveal">
+        <li>Tobias Amstutz</li>
+        <li>Allister Chang</li>
+        <li>Abi Olvera</li>
+      </ul>
+    </div>
+  </section>
+
   </div><!-- /.about-main -->
 
   <div class="about-side">
@@ -1773,7 +1804,7 @@ footer .flag-mark { margin-bottom: 22px; }
           <p>Abi sets the strategy and direction for DC Abundance. She spent a decade as a U.S. diplomat before moving into AI research. She is a fellow at the Roots of Progress Institute and writes <a href="https://abio.substack.com/" target="_blank" rel="noopener">Positive Sum</a>, a Substack on the institutional frictions that make housing, clinics, and daycare scarce.</p>
         </div>
         <div class="member reveal reveal-2">
-          <figure class="member-photo" style="--pos: 50% 26%;">
+          <figure class="member-photo" style="--pos: 50% 50%;">
             <img src="images/tobias-amstutz.jpg" alt="Tobias Amstutz">
           </figure>
           <div class="member-head">
@@ -1784,7 +1815,7 @@ footer .flag-mark { margin-bottom: 22px; }
             <p class="role">Programs Director</p>
             <p class="role-sub">Co-founder</p>
           </div>
-          <p>Tobias runs the day to day programming and organizes the events. He previously interned at the Niskanen Center, where he worked on abundance policy. He was also a fellow on Alex Bores' congressional campaign.</p>
+          <p>Tobias runs the day to day programming and organizes the events. He previously interned at the Niskanen Center, where he worked on abundance policy.</p>
         </div>
         <div class="member reveal reveal-3">
           <figure class="member-photo" style="--pos: 50% 50%;">
@@ -2315,6 +2346,9 @@ footer .flag-mark { margin-bottom: 22px; }
     <a class="js-signup" href="#">Sign up</a>
   </nav>
   <p>DC Abundance · Washington, D.C. · <a href="mailto:hello@dcabundance.org">hello@dcabundance.org</a></p>
+  <!-- Legal line, as counsel asked (Dec 2026). Change "pending" once the
+       IRS determination letter arrives. -->
+  <p class="legal-line">DC Abundance is a program of Peoples Abundance Corporation, a District of Columbia nonprofit. Our application for 501(c)(3) status is pending with the IRS.</p>
   <p class="credit-line">Photographs from the Library of Congress, public domain.</p>
 </footer>
 
